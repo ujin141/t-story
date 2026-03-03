@@ -1,0 +1,42 @@
+{
+  "top_n": 4,
+  "cadence_days": 2,
+  "brief_dir": "data/content-briefs",
+  "candidate_topics": [
+    {
+      "keyword": "티스토리 애드센스 승인 준비 체크리스트",
+      "intent": "informational",
+      "competition": 0.45,
+      "monetization": 0.9,
+      "policy_risk": 0.15
+    },
+    {
+      "keyword": "초보 블로그 키워드 리서치 방법",
+      "intent": "informational",
+      "competition": 0.35,
+      "monetization": 0.7,
+      "policy_risk": 0.1
+    },
+    {
+      "keyword": "티스토리 광고 배치 A/B 테스트 사례",
+      "intent": "commercial",
+      "competition": 0.4,
+      "monetization": 0.85,
+      "policy_risk": 0.2
+    },
+    {
+      "keyword": "블로그 제휴마케팅 링크 운영 가이드",
+      "intent": "commercial",
+      "competition": 0.5,
+      "monetization": 0.88,
+      "policy_risk": 0.2
+    },
+    {
+      "keyword": "검색 유입 늘리는 FAQ 구조화 데이터",
+      "intent": "informational",
+      "competition": 0.55,
+      "monetization": 0.75,
+      "policy_risk": 0.18
+    }
+  ]
+}
