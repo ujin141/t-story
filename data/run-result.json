@@ -1,0 +1,159 @@
+{
+  "run_at": "2026-03-03T08:02:34.758997",
+  "selected_topics": [
+    {
+      "keyword": "티스토리 애드센스 승인 준비 체크리스트",
+      "score": 0.772,
+      "brief": "data/content-briefs/티스토리-애드센스-승인-준비-체크리스트.md"
+    },
+    {
+      "keyword": "티스토리 광고 배치 A/B 테스트 사례",
+      "score": 0.758,
+      "brief": "data/content-briefs/티스토리-광고-배치-A-B-테스트-사례.md"
+    },
+    {
+      "keyword": "블로그 제휴마케팅 링크 운영 가이드",
+      "score": 0.739,
+      "brief": "data/content-briefs/블로그-제휴마케팅-링크-운영-가이드.md"
+    },
+    {
+      "keyword": "초보 블로그 키워드 리서치 방법",
+      "score": 0.703,
+      "brief": "data/content-briefs/초보-블로그-키워드-리서치-방법.md"
+    }
+  ],
+  "review_queue": [
+    {
+      "draft_id": "DRAFT-001",
+      "keyword": "티스토리 애드센스 승인 준비 체크리스트",
+      "required_checks": [
+        "사실검증(출처 링크)",
+        "광고/협찬 고지 여부",
+        "과장/반복 키워드 제거",
+        "문단 가독성(모바일 우선)"
+      ],
+      "status": "pending_human_review"
+    },
+    {
+      "draft_id": "DRAFT-002",
+      "keyword": "티스토리 광고 배치 A/B 테스트 사례",
+      "required_checks": [
+        "사실검증(출처 링크)",
+        "광고/협찬 고지 여부",
+        "과장/반복 키워드 제거",
+        "문단 가독성(모바일 우선)"
+      ],
+      "status": "pending_human_review"
+    },
+    {
+      "draft_id": "DRAFT-003",
+      "keyword": "블로그 제휴마케팅 링크 운영 가이드",
+      "required_checks": [
+        "사실검증(출처 링크)",
+        "광고/협찬 고지 여부",
+        "과장/반복 키워드 제거",
+        "문단 가독성(모바일 우선)"
+      ],
+      "status": "pending_human_review"
+    },
+    {
+      "draft_id": "DRAFT-004",
+      "keyword": "초보 블로그 키워드 리서치 방법",
+      "required_checks": [
+        "사실검증(출처 링크)",
+        "광고/협찬 고지 여부",
+        "과장/반복 키워드 제거",
+        "문단 가독성(모바일 우선)"
+      ],
+      "status": "pending_human_review"
+    }
+  ],
+  "publish_queue": [
+    {
+      "keyword": "티스토리 애드센스 승인 준비 체크리스트",
+      "scheduled_at": "2026-03-03",
+      "slot_offset_days": 0,
+      "category": "수익화/운영",
+      "tags": [
+        "티스토리",
+        "SEO",
+        "애드센스",
+        "블로그운영"
+      ]
+    },
+    {
+      "keyword": "티스토리 광고 배치 A/B 테스트 사례",
+      "scheduled_at": "2026-03-03",
+      "slot_offset_days": 2,
+      "category": "수익화/운영",
+      "tags": [
+        "티스토리",
+        "SEO",
+        "애드센스",
+        "블로그운영"
+      ]
+    },
+    {
+      "keyword": "블로그 제휴마케팅 링크 운영 가이드",
+      "scheduled_at": "2026-03-03",
+      "slot_offset_days": 4,
+      "category": "수익화/운영",
+      "tags": [
+        "티스토리",
+        "SEO",
+        "애드센스",
+        "블로그운영"
+      ]
+    },
+    {
+      "keyword": "초보 블로그 키워드 리서치 방법",
+      "scheduled_at": "2026-03-03",
+      "slot_offset_days": 6,
+      "category": "수익화/운영",
+      "tags": [
+        "티스토리",
+        "SEO",
+        "애드센스",
+        "블로그운영"
+      ]
+    }
+  ],
+  "ad_plan": {
+    "policy": "가독성 우선, 첫 스크롤 과밀 광고 금지",
+    "placements": [
+      {
+        "location": "본문 상단 1개",
+        "goal": "초기 노출"
+      },
+      {
+        "location": "본문 중단 1개",
+        "goal": "콘텐츠 흐름 중 클릭"
+      },
+      {
+        "location": "본문 하단 1개",
+        "goal": "완독 후 전환"
+      }
+    ],
+    "ab_test": {
+      "variant_a": "중단 광고 1개",
+      "variant_b": "중단 광고 2개",
+      "metric": "RPM + 체류시간"
+    }
+  },
+  "metrics_template": {
+    "weekly": [
+      "impressions",
+      "organic_clicks",
+      "avg_position",
+      "avg_session_duration",
+      "adsense_rpm",
+      "affiliate_clicks",
+      "conversions"
+    ],
+    "decision_rules": [
+      "2주 연속 노출 하락 시: 제목/서론/FAQ 재작성",
+      "CTR 낮고 노출 높으면: 메타 타이틀 A/B",
+      "RPM 낮으면: 광고 위치 실험, 단 UX 저하 시 롤백"
+    ]
+  }
+}
